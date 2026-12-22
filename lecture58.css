@@ -1,0 +1,194 @@
+/* body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: hsl(0, 0%, 90%);
+}
+#myH1{
+    font-size: 4rem;
+    font-family: "Arial", sans-serif;
+    color: hsl(0, 0%, 25%);
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    border: 5px solid;
+    border-radius: 50px;
+    background-color: white;
+}
+#display{
+    font-size: 5rem;
+    font-family: monospace;
+    font-weight: bold;
+    color: hsl(0, 0%, 30%);
+    text-shadow: 2px 2px 2px hsla(0, 0%, 0%, 0.75);
+    margin-bottom: 25px;
+}
+#controls button{
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin: 5px;
+    min-width: 125px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.5s ease;
+}
+#startBtn{
+    background-color: hsl(115, 100%, 40%);
+}
+#startBtn:hover{
+    background-color: hsl(115, 100%, 30%);
+}
+#stopBtn{
+    background-color: hsl(10, 90%, 50%);
+}
+#stopBtn:hover{
+    background-color: hsl(10, 90%, 40%);
+}
+#resetBtn{
+    background-color: hsl(205, 90%, 60%);
+}
+#resetBtn:hover{
+    background-color: hsl(205, 90%, 50%);
+}  */
+
+
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;   /* center vertically */
+    min-height: 100vh;
+    margin: 0;
+    /* background: linear-gradient(135deg, #f0f0f0, #dcdcdc); /* subtle gradient */
+    background-color: hsl(0, 0%, 0%);
+    font-family: "Arial", sans-serif;
+}
+
+#myH1 {
+    font-size: 4rem;
+    font-weight: 700;
+    color: hsl(0, 0%, 95%);
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    border: 3px solid hsl(0, 0%, 70%);
+    border-radius: 25px;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* soft shadow */
+    transition: transform 0.3s ease;
+}
+#container:hover {
+    transform: scale(1.02); /* subtle hover zoom */
+}
+
+#display {
+    font-size: 5rem;
+    font-family: monospace;
+    font-weight: bold;
+    color: hsl(0, 0%, 25%);
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+    margin-bottom: 30px;
+    letter-spacing: 2px; /* stopwatch feel */
+}
+
+/* #controls button {
+    font-size: 1.3rem;
+    font-weight: bold;
+    padding: 12px 24px;
+    margin: 8px;
+    min-width: 140px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #fff;
+    transition: transform 0.2s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+#controls button:hover {
+    transform: translateY(-2px); /* lift effect */
+    /* box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+} */ 
+
+/* Button colors */
+/* #startBtn {
+    background-color: hsl(115, 100%, 40%);
+}
+#startBtn:hover {
+    background-color: hsl(115, 100%, 30%);
+}
+
+#stopBtn {
+    background-color: hsl(10, 90%, 50%);
+}
+#stopBtn:hover {
+    background-color: hsl(10, 90%, 40%);
+}
+
+#resetBtn {
+    background-color: hsl(205, 90%, 60%);
+}
+#resetBtn:hover {
+    background-color: hsl(205, 90%, 50%);
+} */
+
+
+#controls button {
+    font-size: 1.3rem;
+    font-weight: bold;
+    padding: 12px 24px;
+    margin: 8px;
+    min-width: 140px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #fff;
+    transition: transform 0.2s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#controls button:hover {
+    transform: translateY(-2px); /* lift effect */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+#controls button:active {
+    transform: translateY(1px); /* pressed down */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Start Button */
+#startBtn {
+    background: linear-gradient(135deg, hsl(115, 100%, 40%), hsl(115, 100%, 30%));
+}
+#startBtn:hover {
+    background: linear-gradient(135deg, hsl(115, 100%, 35%), hsl(115, 100%, 25%));
+}
+
+/* Stop Button */
+#stopBtn {
+    background: linear-gradient(135deg, hsl(10, 90%, 50%), hsl(10, 90%, 40%));
+}
+#stopBtn:hover {
+    background: linear-gradient(135deg, hsl(10, 90%, 45%), hsl(10, 90%, 35%));
+}
+
+/* Reset Button */
+#resetBtn {
+    background: linear-gradient(135deg, hsl(205, 90%, 60%), hsl(205, 90%, 50%));
+}
+#resetBtn:hover {
+    background: linear-gradient(135deg, hsl(205, 90%, 55%), hsl(205, 90%, 45%));
+}
