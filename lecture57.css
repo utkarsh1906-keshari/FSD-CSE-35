@@ -1,0 +1,51 @@
+/* body{
+    background-image: url(background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    background-color: hsl(0, 0%, 0%);
+}
+#clock-container{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    height: 100vh;
+    background-color: hsla(0, 0%, 0%);
+}
+#clock{
+    font-family: monospace;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+    backdrop-filter: blur(5px);
+    background-color: hsla(0, 0%, 100%, 0.1);
+    width: 100%;
+    text-shadow: 3px 3px 5px hsl(0, 0%, 0%);
+} */
+
+
+body {
+    margin: 0;
+    background-color: black; /* pure black background */
+}
+
+#clock-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black; /* remove transparency */
+}
+
+#clock {
+    font-family: monospace;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    text-shadow: 3px 3px 5px black;
+    background: none; /* remove blur and overlay */
+}
